@@ -9,6 +9,7 @@ public class Bandera {
 
         System.out.print("Ingresa tu contraseña");
         String usuario = sc.nextLine();
+        
         System.out.print("Ingresa contraseña");
         String contrasena = sc.nextLine();
 
